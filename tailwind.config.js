@@ -1,5 +1,7 @@
+import * as  tailwindcssAnimate from "tailwindcss-animate";
+import * as  tailwindcssTypography from "@tailwindcss/typography";
 /** @type {import('tailwindcss').Config} */
-module.exports = {
+export default {
   darkMode: ["class"],
   content: [
     "./pages/**/*.{ts,tsx}",
@@ -109,5 +111,6 @@ module.exports = {
   		}
   	}
   },
-  plugins: [require("tailwindcss-animate"), require("@tailwindcss/typography")],
+//   plugins: [require("tailwindcss-animate"), require("@tailwindcss/typography")],
+plugins: [tailwindcssAnimate, tailwindcssTypography],
 };

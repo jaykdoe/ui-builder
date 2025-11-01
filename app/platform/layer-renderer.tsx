@@ -39,7 +39,7 @@ const initialLayers: ComponentLayer[] = [{
         "--radius": "1rem"
       },
       "mode": "light",
-      "colorTheme": "green",
+      "colortheme": "green",
       "borderRadius": 1
     },
     "children": [

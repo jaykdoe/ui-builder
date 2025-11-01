@@ -42,7 +42,7 @@ const initialLayers: ComponentLayer[] = [{
       "borderColor": "hsl(240 5.9% 90%)"
     },
     "mode": "light",
-    "colorTheme": "green",
+    "colortheme": "green",
     "borderRadius": 0.5
   },
   "children": [
